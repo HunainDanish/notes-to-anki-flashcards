@@ -8,7 +8,7 @@ description: Turn lecture slides, PDFs, notes, textbook chapters or Word documen
 Good cards follow the *minimum information principle*: one small fact per card, phrased so there is
 exactly one right answer. That is what makes spaced repetition work - and what you're doing here.
 
-Script: `scripts/anki.py` (Python 3.8+; `pip install genanki` to make .apkg; `pymupdf`,
+Script: `scripts/anki.py` (Python 3.9+; `pip install genanki` to make .apkg; `pymupdf`,
 `python-pptx`, `python-docx` to read PDF/PPTX/DOCX).
 
 ## 1. Extract the material
